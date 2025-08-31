@@ -136,6 +136,15 @@ This document describes the architecture and step-by-step process for deploying 
 - Scaling policies can be added to ASGs based on CPU or request count.
 
 ---
+- registeration for ssl certificate on domain via scm
+<img width="1382" height="539" alt="Screenshot 2025-08-13 012056" src="https://github.com/user-attachments/assets/9c8b554e-15c8-4af9-bbd3-000d351e4e39" />
+
+
+<img width="1709" height="635" alt="Screenshot 2025-08-22 225931" src="https://github.com/user-attachments/assets/9976cf67-10aa-4c99-9321-8a021365dddd" />
+
+- cloudflare setting for alb for domain nileshjadhav.in
+<img width="1465" height="427" alt="Screenshot 2025-08-13 015905" src="https://github.com/user-attachments/assets/0d6cd080-88d4-4342-a863-610aa4631494" />
+
 
 ## 8. Next Steps
 - Implement CI/CD pipeline for app deployment (e.g., CodePipeline or GitHub Actions).
